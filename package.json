@@ -33,6 +33,6 @@
     "typescript": "^5.9.3"
   },
   "optionalDependencies": {
-    "@rollup/rollup-win32-x64-msvc": "^4.55.2"
+    "@rollup/rollup-win32-x64-msvc": "^4.61.0"
   }
 }
